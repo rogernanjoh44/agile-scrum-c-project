@@ -67,6 +67,19 @@ Canvas Group 2, SDC255 (Professor Derrick Major). Scrum roles and module owners 
 | Roger Nanjoh | | | invited |
 | Rodrigue Ouambo | | | invited |
 
+## Team
+
+Canvas Group 2
+SDC255 - Introduction to Agile and Scrum Methodologies
+ECPI University
+Instructor: Professor Derrick Major
+
+| Member | Scrum Role | Modules Owned | GitHub |
+|---|---|---|---|
+| Carrnell Baskerville | Scrum Master / Developer | Menu and Option Selector | Carrnellb |
+| Jacob Cummings | Product Owner / Developer | Calculation 1 and Calculation 2 | Jaccum6784 |
+| Roger Nanjoh | Developer / Integration | Main Integration Function | rogernanjoh44 |
+| Rodrigue Ouambo | Developer / Quality Lead | Write to File and Read File | Invited |
 ## How team members add their code
 
 1. Open the `src` folder on GitHub.
